@@ -17,7 +17,7 @@ prompt> **net stop WAS**
 
 **Modop :**
 1. Il faut rajouter un virtualhost dans le fichier \apache_repo\conf\extra\httpd-vhosts.conf
-_exemple : _
+_exemple :_
 <VirtualHost *:80>
   ServerName localhost
   ServerAlias appcontact.local
@@ -30,5 +30,5 @@ _exemple : _
 </VirtualHost>
 
 2. Il faut rajouter le host dans le fichier hosts (c:\Windows\System32\drivers\etc\hosts)
-_exemple : _
+_exemple :_
 127.0.0.1       appcontact.local
