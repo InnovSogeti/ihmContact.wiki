@@ -20,16 +20,16 @@ prompt> **net stop WAS**
 
 _exemple :_
 
-<VirtualHost *:80>
-  ServerName localhost
-  ServerAlias appcontact.local
-  DocumentRoot "C:/Users/bheurtau/Documents/Stages/apiContact/ihmContact"
-  <Directory "C:/Users/bheurtau/Documents/Stages/apiContact/ihmContact/">
-    Options +Indexes +Includes +FollowSymLinks +MultiViews
-    AllowOverride All
-    Require local
-  </Directory>
-</VirtualHost>
+> <VirtualHost *:80>
+>   ServerName localhost
+>   ServerAlias appcontact.local
+>   DocumentRoot "C:/Users/bheurtau/Documents/Stages/apiContact/ihmContact"
+>   <Directory "C:/Users/bheurtau/Documents/Stages/apiContact/ihmContact/">
+>     Options +Indexes +Includes +FollowSymLinks +MultiViews
+>     AllowOverride All
+>     Require local
+>   </Directory>
+> </VirtualHost>
 
 2. Il faut rajouter le host dans le fichier hosts (c:\Windows\System32\drivers\etc\hosts)
 
