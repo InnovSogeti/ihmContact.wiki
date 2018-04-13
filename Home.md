@@ -16,7 +16,7 @@ prompt> **net stop WAS**
 **Interet :** Faire pointer Apache sur plusieurs projet et les exposer avec des alias propre à chaque projet.
 
 **Modop :**
-1. Il faut rajouter un virtualhost dans le fichier \apache_repo\conf\extra\httpd-vhosts.conf
+1. Il faut rajouter un virtualhost dans le fichier ...\[apache_repo]\conf\extra\httpd-vhosts.conf
 
 _exemple :_
 
